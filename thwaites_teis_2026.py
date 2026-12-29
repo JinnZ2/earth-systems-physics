@@ -44,7 +44,7 @@ UNCITED = "UNCITED"
 CITED_SECONDARY = "CITED_SECONDARY"
 
 SITE = "Thwaites Eastern Ice Shelf (TEIS)"
-READ_BY = "Kavik"
+READ_BY = "the owner"
 READ_PERIOD = "2026-09"
 SEASON = "late austral winter (pre-spring rift window)"
 # The spring window has a source: Wild et al. 2024 report rapid rift
