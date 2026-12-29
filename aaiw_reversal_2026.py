@@ -52,7 +52,7 @@ STUDY: Dict[str, str] = {
     "doi": "10.1038/s41558-026-02758-y",
     "grade": CITED_PRESS,
     "read": "Scientific Frontline 2026-10-28 (sflorg.com/2026/10/oce10282601.html); "
-            "Oceanographic 2026-10-28; Phys.org screenshot supplied by Kavik",
+            "Oceanographic 2026-10-28; Phys.org screenshot supplied by the owner",
 }
 
 REPORTED: Dict[str, Dict] = {
