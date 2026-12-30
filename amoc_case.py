@@ -16,6 +16,21 @@ The model's clock:
   Ben-Yami states plainly the real forcing rate is faster, so the 25-yr lead
   "could shrink to almost nothing."
 
+NEWER WORK 2026-12-29 (dated note beside the clock argument above; the lines
+above are kept as written): Morr, Ben-Yami, Groenke, Schötz, Cotronei,
+Myrvoll-Nilsen, Bathiany, Rypdal & Boers, "Extrapolation from historical data
+cannot reliably predict the time of a potential AMOC collapse", arXiv:2604.20341
+(2026-04-22, read at ABSTRACT depth on 2026-12-29, WO-CURRENCY1C row R30).
+relation: EXTENDS-AVAILABLE · OBSERVED
+scope: beyond the forcing-rate mismatch above, Morr et al. propagate four
+further uncertainties (structural model choice, fit statistics, SST-fingerprint
+representativeness, data coverage/preprocessing) through Ditlevsen & Ditlevsen
+(2023)-style timing estimates and find tipping times extend several millennia;
+historical records and simplified statistical models "do not support a
+meaningful quantitative" collapse date. This file's own conclusion — the
+timeline is a false fit — is consistent with, and if anything weaker than,
+that result. The clock lines above are not rewritten; both sit side by side.
+
 The thing JinnZ2's gut flagged, made explicit:
   The spatial markers (northward drift, abrupt jump, DWBC weakening) are VALID.
   The TIMELINE bolted to them is inherited from a forcing regime that does not
