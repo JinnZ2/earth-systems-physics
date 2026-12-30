@@ -140,6 +140,10 @@ CC0 — No Rights Reserved.
 Use it. Modify it. Build on it. No permission needed.
 
 
+## Link back to Rosetta-Shape-Core
+
+[How this repo connects to Rosetta-Shape-Core](ROSETTA_LINK.md). PROPOSED, 2026-12-29.
+
 <!-- independent-audit-project-v0.1 -->
 ## Independent audit project
 
